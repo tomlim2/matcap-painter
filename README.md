@@ -37,13 +37,18 @@ A single-page painting tool for creating and editing [matcap](https://en.wikiped
 
 ## Setup
 
-Serve with any static file server:
+```bash
+cd web/matcap-painter
+npm install
+```
+
+Serve from the project root with any static file server:
 
 ```bash
 npx serve .
 ```
 
-Open `http://localhost:3000` (or whatever port your server uses).
+Open `http://localhost:3000/web/matcap-painter/` (or whatever port your server uses).
 
 Requires a browser with WebGPU support (Chrome 113+, Edge 113+).
 
